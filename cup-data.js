@@ -327,7 +327,7 @@ window.GALUNGA_CUP = [
         { name: "Brett Lachance", w: 3, l: 0, h: 0 },
         { name: "Jonathan Nance", w: 3, l: 0, h: 0 },
         { name: "Collin Van", w: 3, l: 0, h: 0 },
-        { name: "Jonathan Nance", w: 3, l: 0, h: 0 },
+        { name: "Chris Olson", w: 3, l: 0, h: 0 },
         { name: "Brett McCoy", w: 2, l: 1, h: 0 },
         { name: "Ben Mullikin", w: 2, l: 1, h: 0 },
         { name: "Stephen Oliver", w: 2, l: 1, h: 0 },
