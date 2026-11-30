@@ -104,6 +104,7 @@ window.GALUNGA_CUP = [
     }
   },
   { year: 2025, edition: 12, course: "Robson Ranch Golf Club", winner: "Team Buchanan", runnerUp: "Team Courtney", score: { winner: 17.5, runnerUp: 14.5 },
+    mvp: "Taylor Smith",
     photo: "photos/GalungaCup2025.jpg",
     photoAlt: "Players gathered around the Galunga Cup at Robson Ranch Golf Club after the 2025 Cup",
     video: [
@@ -154,6 +155,7 @@ window.GALUNGA_CUP = [
     }
   },
   { year: 2024, edition: 11, course: "Oak Hollow / Texas Rangers Golf Club", winner: "Team Buchanan", runnerUp: "Team Courtney", score: { winner: 18.5, runnerUp: 14.5 },
+    mvp: "Taylor Smith",
     collage: [
       { src: "photos/cup-2024/IMG_3616.jpg" },
       { src: "photos/cup-2024/IMG_3623.jpg" },
@@ -253,6 +255,7 @@ window.GALUNGA_CUP = [
     }
   },
   { year: 2022, edition: 9, course: "Frisco Lakes Golf Course", winner: "Team Buchanan", runnerUp: "Team Courtney", score: { winner: 17.5, runnerUp: 14.5 },
+    mvp: "Brett McCoy",
     photo: "photos/GalungaCup2022.jpg",
     photoAlt: "A team photo at the 2022 Galunga Cup at Frisco Lakes Golf Course",
     video: [
@@ -298,7 +301,7 @@ window.GALUNGA_CUP = [
     }
   },
   { year: 2021, edition: 8, course: "Robson Ranch Golf Club", winner: "Team Courtney", runnerUp: "Team Buchanan", score: { winner: 19.5, runnerUp: 16.5 },
-    mvp: "Chris Olson",
+    mvp: "Jonathan Nance",
     photo: "photos/Galunga2021TeamCourtney.jpg",
     photoAlt: "Team Courtney, 2021 Galunga Cup champions",
     players: {
@@ -306,7 +309,7 @@ window.GALUNGA_CUP = [
         { name: "Brett Lachance", w: 3, l: 0, h: 0 },
         { name: "Jonathan Nance", w: 3, l: 0, h: 0 },
         { name: "Collin Van", w: 3, l: 0, h: 0 },
-        { name: "Chris Olson", w: 3, l: 0, h: 0 },
+        { name: "Jonathan Nance", w: 3, l: 0, h: 0 },
         { name: "Brett McCoy", w: 2, l: 1, h: 0 },
         { name: "Ben Mullikin", w: 2, l: 1, h: 0 },
         { name: "Stephen Oliver", w: 2, l: 1, h: 0 },
@@ -369,7 +372,7 @@ window.GALUNGA_CUP = [
         { name: "Jonathan Nance", w: 3, l: 0, h: 0 },
         { name: "Stephen Oliver", w: 3, l: 0, h: 0 },
         { name: "Michael Courtney", w: 2, l: 0, h: 1 },
-        { name: "Chris Olson", w: 2, l: 0, h: 1 },
+        { name: "Jonathan Nance", w: 2, l: 0, h: 1 },
         { name: "Ryan Addington", w: 2, l: 0, h: 1 },
         { name: "Ryan Davidson", w: 2, l: 1, h: 0 },
         { name: "Ben Mullikin", w: 2, l: 1, h: 0 },
@@ -402,6 +405,7 @@ window.GALUNGA_CUP = [
     }
   },
   { year: 2019, edition: 6, course: "Pecan Hollow Golf Course", winner: "Team Courtney", runnerUp: "Team Buchanan", score: { winner: 17, runnerUp: 15 },
+    mvp: "Daniel Dodd",
     photo: "photos/GalungaCup2019.jpg",
     photoAlt: "Both teams gathered for the full group photo at the 2019 Galunga Cup at Pecan Hollow Golf Course",
     video: "https://www.youtube.com/watch?v=WJwF1nTUf8E",
@@ -491,7 +495,7 @@ window.GALUNGA_CUP = [
         { name: "Jake Allen", w: 0, l: 2, h: 1 },
         { name: "Brett Lachance", w: 1, l: 2, h: 0 },
         { name: "Ben Mullikin", w: 0, l: 2, h: 1 },
-        { name: "Chris Olson", w: 1, l: 2, h: 0 },
+        { name: "Jonathan Nance", w: 1, l: 2, h: 0 },
         { name: "Vinh Tran", w: 1, l: 2, h: 0 },
         { name: "Daniel Dodd", w: 0, l: 3, h: 0 },
         { name: "Dylan Prater", w: 0, l: 3, h: 0 },
@@ -542,7 +546,7 @@ window.GALUNGA_CUP = [
         { name: "Michael Courtney", w: 1, l: 2, h: 0 },
         { name: "Lance Leribeus", w: 1, l: 2, h: 0 },
         { name: "Phinias Pfuridzo", w: 1, l: 0, h: 1 },
-        { name: "Chris Olson", w: 1, l: 2, h: 0 },
+        { name: "Jonathan Nance", w: 1, l: 2, h: 0 },
         { name: "Paul Ballester", w: 1, l: 2, h: 0 },
         { name: "Brett Loxterman", w: 1, l: 2, h: 0 },
         { name: "Dylan Prater", w: 1, l: 2, h: 0 },
@@ -554,7 +558,8 @@ window.GALUNGA_CUP = [
       ]
     }
   },
-  { year: 2016, edition: 3, winner: "Team Courtney", runnerUp: "Team Buchanan", score: { winner: 15, runnerUp: 9 },
+  { year: 2016, edition: 3, course: "Pecan Hollow Golf Course", winner: "Team Courtney", runnerUp: "Team Buchanan", score: { winner: 15, runnerUp: 9 },
+    mvp: "Stephen Oliver",
     players: {
       winner: [
         { name: "Lance Leribeus", w: 2, l: 0, h: 1 },
@@ -586,7 +591,8 @@ window.GALUNGA_CUP = [
       ]
     }
   },
-  { year: 2015, edition: 2, winner: "Team Buchanan", runnerUp: "Team Courtney", score: { winner: 10, runnerUp: 10 },
+  { year: 2015, edition: 2, course: "Pecan Hollow Golf Course", winner: "Team Buchanan", runnerUp: "Team Courtney", score: { winner: 10, runnerUp: 10 },
+    mvp: "Keith Holley",
     photo: "photos/GalungaCup2015.jpg",
     photoAlt: "The 2015 Galunga Cup", highlights: ["Tied 10–10 after regulation; Team Buchanan won the Cup in a sudden death playoff."],
     players: {
@@ -619,7 +625,8 @@ window.GALUNGA_CUP = [
       ]
     }
   },
-  { year: 2014, edition: 1, winner: "Team Courtney", runnerUp: "Team Buchanan", score: { winner: 7, runnerUp: 5 },
+  { year: 2014, edition: 1, course: "Firewheel Lakes/Bridges", winner: "Team Courtney", runnerUp: "Team Buchanan", score: { winner: 7, runnerUp: 5 },
+    mvp: "Derek Pilkinton",
     players: {
       winner: [
         { name: "Chris Avila", w: 2, l: 0, h: 0 },
