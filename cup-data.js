@@ -156,11 +156,15 @@ window.GALUNGA_CUP = [
   },
   { year: 2024, edition: 11, course: "Oak Hollow / Texas Rangers Golf Club", winner: "Team Buchanan", runnerUp: "Team Courtney", score: { winner: 18.5, runnerUp: 14.5 },
     mvp: "Taylor Smith",
+    photo: "photos/cup-2024/IMG_8962.jpg",
+    photoAlt: "Team Buchanan, 2024 Galunga Cup champions at Oak Hollow / Texas Rangers Golf Club",
+    gallery: [
+      { src: "photos/cup-2024/both-teams.jpg", alt: "Both teams at the 2024 Galunga Cup", caption: "Both teams at Oak Hollow / Texas Rangers Golf Club." }
+    ],
     collage: [
       { src: "photos/cup-2024/IMG_3616.jpg" },
       { src: "photos/cup-2024/IMG_3623.jpg" },
       { src: "photos/cup-2024/IMG_8956.jpg" },
-      { src: "photos/cup-2024/IMG_8962.jpg" },
       { src: "photos/cup-2024/IMG_9794.jpg" }
     ],
     players: {
@@ -206,6 +210,7 @@ window.GALUNGA_CUP = [
     photoAlt: "Team Courtney with the Galunga Cup after winning the 2023 Cup at Pine Dunes Golf Course",
     collage: [
       { src: "photos/cup-2023/IMG_1567.jpg" },
+      { src: "photos/cup-2023/pd1.jpg" },
       { src: "photos/cup-2023/IMG_4282.gif" },
       { src: "photos/cup-2023/IMG_7297.jpg" },
       { src: "photos/cup-2023/IMG_7363.jpg" },
@@ -256,8 +261,16 @@ window.GALUNGA_CUP = [
   },
   { year: 2022, edition: 9, course: "Frisco Lakes Golf Course", winner: "Team Buchanan", runnerUp: "Team Courtney", score: { winner: 17.5, runnerUp: 14.5 },
     mvp: "Brett McCoy",
-    photo: "photos/GalungaCup2022.jpg",
-    photoAlt: "A team photo at the 2022 Galunga Cup at Frisco Lakes Golf Course",
+    photo: "photos/cup-2022/winning-team.jpg",
+    photoAlt: "Team Buchanan, 2022 Galunga Cup champions at Frisco Lakes Golf Course",
+    gallery: [
+      { src: "photos/cup-2022/both-teams.jpg", alt: "Both teams at the 2022 Galunga Cup", caption: "Both teams at Frisco Lakes Golf Course." },
+      { src: "photos/GalungaCup2022.jpg", alt: "A team photo at the 2022 Galunga Cup", caption: "" }
+    ],
+    collage: [
+      { src: "photos/cup-2022/frisco-1.jpg" },
+      { src: "photos/cup-2022/frisco-2.jpg" }
+    ],
     video: [
       { url: "https://www.youtube.com/watch?v=vw2mxSytsyI", title: "2022 Galunga Cup Draft" }
     ],
@@ -302,8 +315,13 @@ window.GALUNGA_CUP = [
   },
   { year: 2021, edition: 8, course: "Robson Ranch Golf Club", winner: "Team Courtney", runnerUp: "Team Buchanan", score: { winner: 19.5, runnerUp: 16.5 },
     mvp: "Jonathan Nance",
-    photo: "photos/Galunga2021TeamCourtney.jpg",
-    photoAlt: "Team Courtney, 2021 Galunga Cup champions",
+    photo: "photos/cup-2021/winning-team.jpg",
+    photoAlt: "Team Courtney, 2021 Galunga Cup champions at Robson Ranch Golf Club",
+    collage: [
+      { src: "photos/Galunga2021TeamCourtney.jpg" },
+      { src: "photos/cup-2021/robson.jpg" },
+      { src: "photos/cup-2021/robson-2.jpg" }
+    ],
     players: {
       winner: [
         { name: "Brett Lachance", w: 3, l: 0, h: 0 },
@@ -361,6 +379,9 @@ window.GALUNGA_CUP = [
       { src: "photos/TeamBuchananCup2020.jpg", alt: "Team Buchanan at the 2020 Galunga Cup", caption: "Team Buchanan, 2020 runner-up." },
       { src: "photos/TaylorCup2020MVP.jpg", alt: "Taylor Baranowski holding the Galunga Cup and the MVP trophy", caption: "Taylor Baranowski, 2020 Cup MVP." }
     ],
+    collage: [
+      { src: "photos/cup-2020/bridlewood.jpg" }
+    ],
     video: [
       { url: "https://www.youtube.com/watch?v=c_XKM_7K0v0", title: "2020 Galunga Cup Hype Video" }
     ],
@@ -406,8 +427,19 @@ window.GALUNGA_CUP = [
   },
   { year: 2019, edition: 6, course: "Pecan Hollow Golf Course", winner: "Team Courtney", runnerUp: "Team Buchanan", score: { winner: 17, runnerUp: 15 },
     mvp: "Daniel Dodd",
-    photo: "photos/GalungaCup2019.jpg",
-    photoAlt: "Both teams gathered for the full group photo at the 2019 Galunga Cup at Pecan Hollow Golf Course",
+    photo: "photos/cup-2019/winning-team.jpg",
+    photoAlt: "Team Courtney, 2019 Galunga Cup champions at Pecan Hollow Golf Course",
+    gallery: [
+      { src: "photos/GalungaCup2019.jpg", alt: "Both teams gathered for the full group photo at the 2019 Galunga Cup", caption: "Both teams at Pecan Hollow Golf Course." },
+      { src: "photos/cup-2019/both-teams.jpg", alt: "Both teams at the 2019 Galunga Cup", caption: "" }
+    ],
+    collage: [
+      { src: "photos/cup-2019/pecan.jpg" }
+    ],
+    videos: [
+      { src: "media/cup-2019/mickey.mp4", poster: "media/cup-2019/mickey.jpg", caption: "" },
+      { src: "media/cup-2019/champagne.mp4", poster: "media/cup-2019/champagne.jpg", caption: "Winning team champagne" }
+    ],
     video: "https://www.youtube.com/watch?v=WJwF1nTUf8E",
     players: {
       winner: [
@@ -452,6 +484,11 @@ window.GALUNGA_CUP = [
     mvp: "Will McGaffey",
     photo: "photos/GalungaCup2018.jpg",
     photoAlt: "Both teams gathered for the full group photo at the 2018 Galunga Cup at Coyote Ridge Golf Club",
+    gallery: [
+      { src: "photos/cup-2018/team-buchanan.jpg", alt: "Team Buchanan at the 2018 Galunga Cup", caption: "Team Buchanan, 2018 champions." },
+      { src: "photos/cup-2018/team-buchanan-2.jpg", alt: "Team Buchanan at the 2018 Galunga Cup", caption: "Team Buchanan, 2018 champions." },
+      { src: "photos/cup-2018/team-courtney.jpg", alt: "Team Courtney at the 2018 Galunga Cup", caption: "Team Courtney, 2018 runner-up." }
+    ],
     collage: [
       { src: "photos/cup-2018/IMG_5230.jpg" },
       { src: "photos/cup-2018/IMG_5239.jpg" },
@@ -595,6 +632,9 @@ window.GALUNGA_CUP = [
     mvp: "Keith Holley",
     photo: "photos/GalungaCup2015.jpg",
     photoAlt: "The 2015 Galunga Cup", highlights: ["Tied 10–10 after regulation; Team Buchanan won the Cup in a sudden death playoff."],
+    gallery: [
+      { src: "photos/cup-2015/team.jpg", alt: "A team photo from the 2015 Galunga Cup", caption: "" }
+    ],
     players: {
       winner: [
         { name: "Jared Armstrong", w: 2, l: 1, h: 0 },
@@ -627,6 +667,8 @@ window.GALUNGA_CUP = [
   },
   { year: 2014, edition: 1, course: "Firewheel Lakes/Bridges", winner: "Team Courtney", runnerUp: "Team Buchanan", score: { winner: 7, runnerUp: 5 },
     mvp: "Derek Pilkinton",
+    photo: "photos/cup-2014/team.jpg",
+    photoAlt: "Team Courtney, 2014 Galunga Cup champions",
     players: {
       winner: [
         { name: "Chris Avila", w: 2, l: 0, h: 0 },
