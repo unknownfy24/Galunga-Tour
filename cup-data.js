@@ -297,7 +297,8 @@ window.GALUNGA_CUP = [
       ]
     }
   },
-  { year: 2021, edition: 8, winner: "Team Courtney", runnerUp: "Team Buchanan", score: { winner: 19.5, runnerUp: 16.5 },
+  { year: 2021, edition: 8, course: "Robson Ranch Golf Club", winner: "Team Courtney", runnerUp: "Team Buchanan", score: { winner: 19.5, runnerUp: 16.5 },
+    mvp: "Chris Olson",
     photo: "photos/Galunga2021TeamCourtney.jpg",
     photoAlt: "Team Courtney, 2021 Galunga Cup champions",
     players: {
