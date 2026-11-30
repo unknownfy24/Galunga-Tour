@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Galunga Cup | The Galunga Tour</title>
+  <meta name="description" content="The Galunga Cup: 13 years of team match play. Browse every year, the winners, scores and MVPs.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="cup.css">
+  <link rel="shortcut icon" href="favicon.ico"><link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png"><link rel="icon" type="image/png" sizes="48x48" href="favicon-48.png"><link rel="apple-touch-icon" href="favicon-192.png">
+</head>
+<body>
+  <nav>
+    <a href="/" class="nav-logo">
+      <img src="logo-circle.svg" alt="The Galunga Tour" style="height:42px; width:42px;">
+      <div>
+        <div class="logo-text">The Galunga Tour</div>
+        <div class="logo-sub">Est. 2014</div>
+      </div>
+    </a>
+    <ul id="nav-menu">
+      <li><a href="/">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="players.html">Players</a></li>
+      <li><a href="schedule.html">Schedule</a></li>
+      <li><a href="cup.html" class="active">Galunga Cup</a></li>
+      <li><a href="archive.html">Archive</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <button class="nav-hamburger" aria-label="Toggle navigation" onclick="this.classList.toggle('open'); document.getElementById('nav-menu').classList.toggle('nav-open');"><span></span><span></span><span></span></button>
+  </nav>
+
+  <div class="page-hero">
+    <h1>The Galunga Cup</h1>
+    <p>13 years of team match play &middot; 2014&ndash;2026</p>
+  </div>
+
+  <div class="cup-wrap">
+    <div id="cup-latest"></div>
+    <h2 class="section-title">Every Year</h2>
+    <p class="section-sub">Pick a year to see what happened and who won.</p>
+    <div class="cup-grid" id="cup-grid"></div>
+  </div>
+
+  <footer>
+    <div class="footer-logo">The Galunga Tour</div>
+    <p>&copy; 2026 The Galunga Tour. All rights reserved. | <a href="contact.html">Contact Us</a></p>
+  </footer>
+  <script src="cup-data.js"></script>
+
+  <script>
+  (function () {
+    var data = window.GALUNGA_CUP.slice().sort(function (a, b) { return b.year - a.year; });
+    function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
+
+    var latest = data.filter(function (y) { return y.winner; })[0];
+    if (latest) {
+      var box = el('a', 'cup-latest'); box.href = 'cup-year.html?year=' + latest.year; box.style.textDecoration = 'none';
+      if (latest.photo) { var img = el('img'); img.src = latest.photo; img.alt = latest.photoAlt || ''; box.appendChild(img); }
+      var body = el('div', 'cup-latest-body');
+      body.appendChild(el('p', 'cup-eyebrow', 'Most recent champion · ' + latest.year + (latest.course ? ' · ' + latest.course : '')));
+      body.appendChild(el('h2', null, latest.winner));
+      var line = latest.score && latest.runnerUp ? 'Beat ' + latest.runnerUp + ' ' + latest.score.winner + ' to ' + latest.score.runnerUp + '.' : '';
+      if (latest.mvp) line += ' MVP: ' + latest.mvp + '.';
+      body.appendChild(el('p', null, line.trim()));
+      body.appendChild(el('span', 'btn btn-gold', 'See the ' + latest.year + ' Cup'));
+      box.appendChild(body);
+      document.getElementById('cup-latest').appendChild(box);
+    }
+
+    var grid = document.getElementById('cup-grid');
+    data.forEach(function (y) {
+      var a = el('a', 'cup-tile'); a.href = 'cup-year.html?year=' + y.year;
+      a.appendChild(el('div', 'cup-tile-year', String(y.year)));
+      a.appendChild(el('div', 'cup-tile-edition', 'Cup No. ' + y.edition));
+      if (y.course) a.appendChild(el('div', 'cup-tile-course', y.course));
+      if (y.winner) {
+        a.appendChild(el('div', 'cup-tile-winner', y.winner));
+        if (y.score) a.appendChild(el('div', 'cup-tile-score', y.score.winner + ' – ' + y.score.runnerUp + (y.runnerUp ? ' over ' + y.runnerUp : '')));
+      } else {
+        a.appendChild(el('div', 'cup-tile-tbd', 'Results coming soon'));
+      }
+      grid.appendChild(a);
+    });
+  })();
+  </script>
+</body>
+</html>
