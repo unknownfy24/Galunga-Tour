@@ -19,7 +19,7 @@
     "last_name": "Mccoy",
     "club_name": "USGA/Texas GC",
     "low_hi": "8.9",
-    "updated_at": "2026-11-15"
+    "updated_at": "2026-11-29"
   },
   {
     "id": "ryan-addington",
@@ -58,23 +58,23 @@
     "id": "taylor-smith",
     "name": "Taylor Smith",
     "ghin_number": "2936914",
-    "handicap_index": 6.2,
+    "handicap_index": 5.9,
     "first_name": "Taylor",
     "last_name": "Smith",
     "club_name": "USGA/Texas GC",
     "low_hi": "3.9",
-    "updated_at": "2026-11-25"
+    "updated_at": "2026-11-30"
   },
   {
     "id": "eric-anderson",
     "name": "Eric Anderson",
     "ghin_number": "1947688",
-    "handicap_index": 1.7,
+    "handicap_index": 1.8,
     "first_name": "Eric",
     "last_name": "Anderson",
     "club_name": "The Courses at Watters Creek",
     "low_hi": "1.0",
-    "updated_at": "2026-11-22"
+    "updated_at": "2026-11-28"
   },
   {
     "id": "jonathan-nance",
@@ -85,7 +85,7 @@
     "last_name": "Nance",
     "club_name": "USGA/Texas GC",
     "low_hi": "7.2",
-    "updated_at": "2026-10-18"
+    "updated_at": "2026-11-30"
   },
   {
     "id": "brendan-sommer",
@@ -168,23 +168,23 @@
     "id": "austin-harmon",
     "name": "Austin Harmon",
     "ghin_number": "11162545",
-    "handicap_index": 5.3,
+    "handicap_index": 6.1,
     "first_name": "Austin",
     "last_name": "Harmon",
     "club_name": "USGA/Texas GC",
     "low_hi": "4.8",
-    "updated_at": "2026-11-07"
+    "updated_at": "2026-11-30"
   },
   {
     "id": "vinh-tran",
     "name": "Vinh Tran",
     "ghin_number": "10283523",
-    "handicap_index": 3.7,
+    "handicap_index": 3.5,
     "first_name": "Vinh",
     "last_name": "Tran",
     "club_name": "USGA/Texas GC",
-    "low_hi": "3.7",
-    "updated_at": "2026-11-21"
+    "low_hi": "3.5",
+    "updated_at": "2026-11-29"
   },
   {
     "id": "bryan-stamp",
@@ -206,7 +206,7 @@
     "last_name": "Yarbrough",
     "club_name": "USGA/Texas GC",
     "low_hi": "8.5",
-    "updated_at": "2026-11-25"
+    "updated_at": "2026-11-30"
   },
   {
     "id": "joe-reina",
@@ -245,12 +245,12 @@
     "id": "marc-tardif",
     "name": "Marc Tardif",
     "ghin_number": "10265888",
-    "handicap_index": 10.4,
+    "handicap_index": 10.3,
     "first_name": "Marc",
     "last_name": "Tardif",
     "club_name": "USGA/Texas GC",
-    "low_hi": "10.4",
-    "updated_at": "2026-11-08"
+    "low_hi": "10.3",
+    "updated_at": "2026-11-30"
   },
   {
     "id": "daniel-dodd",
