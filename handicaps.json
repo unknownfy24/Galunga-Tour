@@ -69,12 +69,12 @@
     "id": "eric-anderson",
     "name": "Eric Anderson",
     "ghin_number": "1947688",
-    "handicap_index": 1.8,
+    "handicap_index": 2.2,
     "first_name": "Eric",
     "last_name": "Anderson",
     "club_name": "The Courses at Watters Creek",
     "low_hi": "1.0",
-    "updated_at": "2026-11-28"
+    "updated_at": "2026-12-13"
   },
   {
     "id": "jonathan-nance",
@@ -227,8 +227,8 @@
     "first_name": "Michael",
     "last_name": "Barrett",
     "club_name": "Tenison Park Golf Course",
-    "low_hi": "2.6",
-    "updated_at": "2026-11-02"
+    "low_hi": "2.9",
+    "updated_at": "2026-12-14"
   },
   {
     "id": "spencer-haines",
@@ -250,7 +250,7 @@
     "last_name": "Tardif",
     "club_name": "USGA/Texas GC",
     "low_hi": "10.3",
-    "updated_at": "2026-12-07"
+    "updated_at": "2026-12-14"
   },
   {
     "id": "daniel-dodd",
