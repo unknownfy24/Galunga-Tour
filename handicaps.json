@@ -58,23 +58,23 @@
     "id": "taylor-smith",
     "name": "Taylor Smith",
     "ghin_number": "2936914",
-    "handicap_index": 5.9,
+    "handicap_index": 6,
     "first_name": "Taylor",
     "last_name": "Smith",
     "club_name": "USGA/Texas GC",
     "low_hi": "3.9",
-    "updated_at": "2026-12-07"
+    "updated_at": "2026-12-20"
   },
   {
     "id": "eric-anderson",
     "name": "Eric Anderson",
     "ghin_number": "1947688",
-    "handicap_index": 2.2,
+    "handicap_index": 1.7,
     "first_name": "Eric",
     "last_name": "Anderson",
     "club_name": "The Courses at Watters Creek",
     "low_hi": "1.0",
-    "updated_at": "2026-12-13"
+    "updated_at": "2026-12-19"
   },
   {
     "id": "jonathan-nance",
@@ -85,18 +85,18 @@
     "last_name": "Nance",
     "club_name": "USGA/Texas GC",
     "low_hi": "7.2",
-    "updated_at": "2026-11-30"
+    "updated_at": "2026-12-20"
   },
   {
     "id": "brendan-sommer",
     "name": "Brendan Sommer",
     "ghin_number": "12141067",
-    "handicap_index": 5,
+    "handicap_index": 4.8,
     "first_name": "Brendan",
     "last_name": "Sommer",
     "club_name": "USGA/MetAmateur GC",
     "low_hi": "2.5",
-    "updated_at": "2026-12-05"
+    "updated_at": "2026-12-19"
   },
   {
     "id": "brett-lachance",
@@ -173,7 +173,7 @@
     "last_name": "Harmon",
     "club_name": "USGA/Texas GC",
     "low_hi": "4.8",
-    "updated_at": "2026-11-30"
+    "updated_at": "2026-12-21"
   },
   {
     "id": "vinh-tran",
@@ -184,7 +184,7 @@
     "last_name": "Tran",
     "club_name": "USGA/Texas GC",
     "low_hi": "3.5",
-    "updated_at": "2026-12-07"
+    "updated_at": "2026-12-19"
   },
   {
     "id": "bryan-stamp",
@@ -228,7 +228,7 @@
     "last_name": "Barrett",
     "club_name": "Tenison Park Golf Course",
     "low_hi": "2.9",
-    "updated_at": "2026-12-14"
+    "updated_at": "2026-12-21"
   },
   {
     "id": "spencer-haines",
@@ -245,12 +245,12 @@
     "id": "marc-tardif",
     "name": "Marc Tardif",
     "ghin_number": "10265888",
-    "handicap_index": 10.6,
+    "handicap_index": 11,
     "first_name": "Marc",
     "last_name": "Tardif",
     "club_name": "USGA/Texas GC",
     "low_hi": "10.3",
-    "updated_at": "2026-12-14"
+    "updated_at": "2026-12-21"
   },
   {
     "id": "daniel-dodd",
@@ -322,12 +322,12 @@
     "id": "ryan-davidson",
     "name": "Ryan Davidson",
     "ghin_number": "10211404",
-    "handicap_index": 11.9,
+    "handicap_index": 12,
     "first_name": "Ryan",
     "last_name": "Davidson",
     "club_name": "USGA/Texas GC",
     "low_hi": "11.3",
-    "updated_at": "2026-11-01"
+    "updated_at": "2026-12-19"
   },
   {
     "id": "derek-fournier",
